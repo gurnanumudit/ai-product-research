@@ -49,7 +49,7 @@ test('production homepage and article render with direct study links', async () 
     assert.ok(!homeHtml.includes('—'), 'homepage copy avoids em dashes');
     assert.ok(!homeHtml.includes('<h1 id="research-title">Research</h1>'));
     assert.ok(homeHtml.includes('I measure cost, success and decision quality'));
-    for (const text of ['Three questions guide the work', 'Cost and quality', 'Trust and review', 'Agent behavior', 'All 10 published studies', 'Flagship research', 'How AI negotiates', 'Featured exploration', 'How AI negotiates Part 2', 'Nov 4, 2026', 'My background is in finance and data science', 'what an AI system delivers per dollar']) assert.ok(homeHtml.includes(text), `Missing homepage content: ${text}`);
+    for (const text of ['Three questions guide the work', 'Cost and quality', 'Trust and review', 'Agent behavior', 'All 11 published studies', 'Flagship research', 'How AI negotiates', 'Featured exploration', 'How AI negotiates Part 2', 'Nov 4, 2026', 'My background is in finance and data science', 'what an AI system delivers per dollar']) assert.ok(homeHtml.includes(text), `Missing homepage content: ${text}`);
     for (const text of ['Checking calculations and cited figures helped select more wrong answers', 'That advantage did not hold across models.', 'Test whether your checks catch the mistakes your AI makes.']) assert.ok(homeHtml.includes(text), `Missing flagship summary: ${text}`);
     assert.ok(homeHtml.includes('application/ld+json'), 'homepage includes structured data');
     assert.equal((await fetch(`http://localhost:${port}/robots.txt`)).status, 200);
@@ -61,6 +61,15 @@ test('production homepage and article render with direct study links', async () 
     assert.match(feed.headers.get('content-type'), /application\/rss\+xml/);
     assert.ok((await feed.text()).includes('How AI negotiates Part 2'));
     for (const removed of ['Show article covers', 'Coming next', 'Prompt vs harness', 'Forthcoming conclusion']) assert.ok(!homeHtml.includes(removed), `Unwanted homepage content: ${removed}`);
+    const escalationPath='/research/when-is-ai-escalation-worth-the-cost';
+    assert.ok(homeHtml.includes(escalationPath));
+    const escalationResponse=await fetch(`http://localhost:${port}${escalationPath}`);assert.equal(escalationResponse.status,200);
+    const escalationHtml=await escalationResponse.text();checkAnchors(escalationHtml);
+    for(const text of ['December 4, 2026','Part 3','appendix-research','cost-split-hitab','02937a2523753630a5e569eb4f6fe6852bd3f331','1.84¢','7.50¢'])assert.ok(escalationHtml.includes(text),`Missing escalation content: ${text}`);
+    for(const text of ['Review draft','not yet pushed','prepared locally','mudit-escalation-cost-review'])assert.ok(!escalationHtml.includes(text),`Stale escalation copy: ${text}`);
+    assert.ok(escalationHtml.includes(reviewBuild?'noindex, nofollow':'index, follow'));
+    await checkSocialPreview(port,escalationPath,'/research-assets/escalation-costs/escalation-hero-v1.png');
+    for(const asset of ['chart-data.json','research-code.zip','chart-assets-v2.zip'])assert.equal((await fetch(`http://localhost:${port}/research-assets/escalation-costs/${asset}`)).status,200);
     const teamworkPath='/research/when-does-an-ai-team-beat-one-agent';
     assert.ok(homeHtml.includes(teamworkPath));
     assert.ok(!homeHtml.includes('Agent decisions'));

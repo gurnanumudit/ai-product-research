@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${publicOrigin}/`,
-      lastModified: new Date("2026-11-21"),
+      lastModified: new Date("2026-12-04"),
       changeFrequency: "weekly",
       priority: 1,
     },

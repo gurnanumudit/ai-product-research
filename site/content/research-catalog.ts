@@ -39,6 +39,17 @@ export const researchTracks: {
 ];
 
 export const publishedStudies: ResearchStudy[] = [
+{
+  "id": "escalation",
+  "track": "trust",
+  "title": "When is AI escalation worth the cost? · Part 3",
+  "path": "/research/when-is-ai-escalation-worth-the-cost",
+  "date": "Dec 4, 2026",
+  "iso": "2026-12-04",
+  "method": "Financial review · Part 3",
+  "summary": "Source checks improved Luna’s answers and matched Sol’s score on two datasets. Only HiTab made escalation cheaper than Sol alone.",
+  "image": "/research-assets/escalation-costs/escalation-hero-v1.png"
+},
   {
     id: "teamwork",
     track: "agents",
