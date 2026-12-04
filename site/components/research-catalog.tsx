@@ -11,6 +11,7 @@ import styles from "./research-home.module.css";
 
 const financialPartOne = "/research/which-financial-ai-answers-should-we-review";
 const financialPartTwo = "/research/which-financial-ai-answers-should-we-review-part-2";
+const financialPartThree = "/research/when-is-ai-escalation-worth-the-cost";
 
 export function ResearchCatalog() {
   const [selected, setSelected] = useState<ResearchTrack | "all">("all");
@@ -47,7 +48,7 @@ export function ResearchCatalog() {
 
     <section id="flagship" className={styles.featured} aria-labelledby="flagship-title">
       <div className={styles.sectionHeading}>
-        <div><h2 id="flagship-title">Flagship research</h2><p>Start with the result, then see whether it travelled.</p></div>
+        <div><h2 id="flagship-title">Flagship research</h2><p>From finding mistakes to asking whether fixing them is worth the cost.</p></div>
       </div>
       <div className={styles.featuredGrid}>
         <article className={`${styles.highlightCard} ${styles.flagshipCard}`}>
@@ -55,11 +56,11 @@ export function ResearchCatalog() {
             <img src="/research-assets/financial-answer-review/cover-v3.png" width={1200} height={600} alt="" loading="lazy" />
           </a>
           <div className={styles.highlightCopy}>
-            <p className={styles.eyebrow}>Trust and review · Two-part study</p>
+            <p className={styles.eyebrow}>Trust and review · Three-part series</p>
             <h3><a href={financialPartOne}>Which financial AI answers should we review?</a></h3>
-            <p className={styles.decisionLine}>Test whether your checks catch the mistakes your AI makes.</p>
-            <p className={styles.keyNumbers}><strong>Part 1:</strong> Checking calculations and cited figures helped select more wrong answers for review than relying on the AI’s confidence.<br /><br /><strong>Part 2:</strong> That advantage did not hold across models. Some wrong answers passed the checks without a warning.</p>
-            <div className={styles.highlightLinks}><a href={financialPartOne}>Read Part 1 →</a><a href={financialPartTwo}>Read Part 2 →</a></div>
+            <p className={styles.decisionLine}>Can we catch AI mistakes, improve the answers and make the extra work pay off?</p>
+            <p className={styles.keyNumbers}><strong>Part 1:</strong> Checking calculations and cited figures helped select more wrong answers for review than relying on the AI’s confidence.<br /><br /><strong>Part 2:</strong> That advantage did not hold across models. Some wrong answers passed the checks without a warning.<br /><br /><strong>Part 3:</strong> Source checks and escalation improved answers, but cost less than using the stronger model alone on only one of three datasets.</p>
+            <div className={styles.highlightLinks}><a href={financialPartOne}>Read Part 1</a><a href={financialPartTwo}>Read Part 2</a><a href={financialPartThree}>Read Part 3</a></div>
           </div>
         </article>
 

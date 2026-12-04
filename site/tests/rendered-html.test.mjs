@@ -50,7 +50,7 @@ test('production homepage and article render with direct study links', async () 
     assert.ok(!homeHtml.includes('<h1 id="research-title">Research</h1>'));
     assert.ok(homeHtml.includes('I measure cost, success and decision quality'));
     for (const text of ['Three questions guide the work', 'Cost and quality', 'Trust and review', 'Agent behavior', 'All 11 published studies', 'Flagship research', 'How AI negotiates', 'Featured exploration', 'How AI negotiates Part 2', 'Nov 4, 2026', 'My background is in finance and data science', 'what an AI system delivers per dollar']) assert.ok(homeHtml.includes(text), `Missing homepage content: ${text}`);
-    for (const text of ['Checking calculations and cited figures helped select more wrong answers', 'That advantage did not hold across models.', 'Test whether your checks catch the mistakes your AI makes.']) assert.ok(homeHtml.includes(text), `Missing flagship summary: ${text}`);
+    for (const text of ['Checking calculations and cited figures helped select more wrong answers', 'That advantage did not hold across models.', 'Can we catch AI mistakes, improve the answers and make the extra work pay off?', 'Three-part series', 'Source checks and escalation improved answers', 'Read Part 3']) assert.ok(homeHtml.includes(text), `Missing flagship summary: ${text}`);
     assert.ok(homeHtml.includes('application/ld+json'), 'homepage includes structured data');
     assert.equal((await fetch(`http://localhost:${port}/robots.txt`)).status, 200);
     const sitemap = await fetch(`http://localhost:${port}/sitemap.xml`);
