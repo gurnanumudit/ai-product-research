@@ -1,0 +1,30 @@
+{
+  "excluded": [
+    "questions",
+    "answers",
+    "reference values",
+    "source access traces",
+    "source text",
+    "task/component/model call identities",
+    "answer hashes",
+    "credentials",
+    "private paths"
+  ],
+  "exported_fields": [
+    "pseudonymous id",
+    "operational_complete",
+    "source_qualified",
+    "accepted state/format by regime",
+    "frozen Boolean/null routes",
+    "integer/null per-role conservative cost"
+  ],
+  "files": {
+    "observations.json": "85b2f2ee226be8c8d5475f885049340a305779c203928afca90be9e434ccb1b7"
+  },
+  "schema_version": 1,
+  "source_summary_hashes": {
+    "databench": "50bac83d0eec25a75b43fd0086f1a1abca2c17f85130a3c9e1b7342b21393508",
+    "dsbench": "25386052ff1915af239cf389dd35880e7c0afc674723e471837d3dd25574e5a4",
+    "hitab": "875b26777406087d1616c9e4087a0859ef9600ee9eebacb205b4fb6f4d083bd9"
+  }
+}

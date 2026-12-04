@@ -6,6 +6,12 @@ Independent research by [Mudit Gurnani](https://www.linkedin.com/in/muditgurnani
 
 ## Published articles
 
+### When is AI escalation worth the cost? · Part 3
+
+[Research code](research/escalation-costs/README.md) · [Read the article](https://research.muditgurnani.com/research/when-is-ai-escalation-worth-the-cost)
+
+Source-based checks improved Luna’s answers, but only HiTab had lower model-use cost than Sol alone. The offline package reproduces reviewed outcomes and costs from derived data, without model calls or raw benchmark redistribution. December 4, 2026.
+
 ### When does an AI team beat one agent?
 
 [Research code and offline reproduction](research/cooperbench-teamwork/README.md) · [Read the article](https://research.muditgurnani.com/research/when-does-an-ai-team-beat-one-agent)

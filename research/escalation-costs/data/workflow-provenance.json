@@ -1,0 +1,25 @@
+{
+  "scope": "Reviewed latest DSBench/DataBench transfer protocol; no raw payload export",
+  "sources": {
+    "public_operational_predicates": {
+      "original_file_name": "public_routes.py",
+      "sha256": "851d77da0c51fa5d89a162384224d13cb994d50e352ae21cc26f06c3a00bf77e"
+    },
+    "schema_and_route_protocol": {
+      "original_file_name": "evidence_protocol.py",
+      "sha256": "28dc758ca5c070d0ee0d8fc9082deb3bfb5c027eac21cc4d68d0913cde36a76a"
+    },
+    "self_request_prompt": {
+      "original_file_name": "prompts/self_request.txt",
+      "sha256": "eea09c5aba9da5b5bf14ccdeacfe7b6f5b8b8018f3104f3db00559a4d88172e0"
+    },
+    "source_contract_prompt": {
+      "original_file_name": "prompts/contract.txt",
+      "sha256": "8fe93d9d3df8d6a9bdbfb4cad3fd6ba8eb7129477762b520734f1785f4d1baaf"
+    },
+    "verifier_prompt": {
+      "original_file_name": "prompts/verdict.txt",
+      "sha256": "a75b090f969b1cde5fe2c55b7fe06b638a58477888084249ceec8f77137b1a79"
+    }
+  }
+}
