@@ -1,0 +1,73 @@
+sample,metric,comparison,estimate,lower,upper,test,raw_p,holm_p
+BigCodeBench / Luna,Completion (pp),Guidance vs Baseline,-3.030303030303024,-7.070707070707073,0.0,Exact McNemar,0.25,1
+BigCodeBench / Luna,Completion (pp),Cutoff vs Baseline,-6.060606060606055,-12.121212121212125,0.0,Exact McNemar,0.109375,1
+BigCodeBench / Luna,Completion (pp),Guidance vs Cutoff,3.030303030303031,-3.030303030303031,10.101010101010104,Exact McNemar,0.548828125,1
+BigCodeBench / Luna,Spend/task (%),Guidance vs Baseline,-3.501637526892351,-9.351930424228193,2.7997286972991247,Paired t,0.2768895120691781,1
+BigCodeBench / Luna,Spend/task (%),Cutoff vs Baseline,-20.64066047256211,-25.406470546157024,-15.300153603268685,Paired t,2.6747089008480232e-08,1.8188020525766559e-06
+BigCodeBench / Luna,Spend/task (%),Guidance vs Cutoff,21.596730829323587,13.156471796217067,30.688081543451812,Paired t,8.435915329034896e-06,0.0005648322403430939
+BigCodeBench / Luna,Spend/solve (%),Guidance vs Baseline,1.405058870045402,-6.5342290005876364,11.265761027649592,Centered bootstrap,0.7535623218839058,1
+BigCodeBench / Luna,Spend/solve (%),Cutoff vs Baseline,-12.137874094622283,-21.892706865423992,-0.21036577320665625,Centered bootstrap,0.03874806259687016,1
+BigCodeBench / Luna,Spend/solve (%),Guidance vs Cutoff,15.413846210883426,0.4994163904419949,31.956311354284956,Centered bootstrap,0.04004799760012,1
+BigCodeBench / Sol,Completion (pp),Guidance vs Baseline,-3.030303030303031,-9.090909090909093,3.030303030303031,Exact McNemar,0.5078125,1
+BigCodeBench / Sol,Completion (pp),Cutoff vs Baseline,-7.070707070707073,-13.131313131313135,-2.0202020202020208,Exact McNemar,0.0390625,1
+BigCodeBench / Sol,Completion (pp),Guidance vs Cutoff,4.0404040404040416,0.0,9.090909090909093,Exact McNemar,0.21875,1
+BigCodeBench / Sol,Spend/task (%),Guidance vs Baseline,-5.021612278916851,-9.45484545972727,-0.3412785997268314,Paired t,0.03520138576869266,1
+BigCodeBench / Sol,Spend/task (%),Cutoff vs Baseline,-17.741615519807528,-22.0031000127266,-13.260702574754053,Paired t,6.6375568484794135e-09,4.712665362420384e-07
+BigCodeBench / Sol,Spend/task (%),Guidance vs Cutoff,15.463473202483824,9.238136143102995,22.34770992085794,Paired t,2.0139653600115143e-05,0.0013090774840074843
+BigCodeBench / Sol,Spend/solve (%),Guidance vs Baseline,-0.35054403033899373,-9.447625785104325,10.78268955010209,Centered bootstrap,0.9460026998650067,1
+BigCodeBench / Sol,Spend/solve (%),Cutoff vs Baseline,-7.639708653818898,-16.22676047894234,3.7164856089184033,Centered bootstrap,0.14179291035448227,1
+BigCodeBench / Sol,Spend/solve (%),Guidance vs Cutoff,7.8920979105175775,-1.641470461645539,17.538095327915016,Centered bootstrap,0.09164541772911354,1
+BigCodeBench / Sol minus Luna,Completion (pp),Guidance vs Baseline,-7.105427357601002e-15,-7.07070707070708,7.07070707070708,Centered bootstrap,1.0,1
+BigCodeBench / Sol minus Luna,Completion (pp),Cutoff vs Baseline,-1.0101010101010175,-9.090909090909093,7.070707070707073,Centered bootstrap,0.903954802259887,1
+BigCodeBench / Sol minus Luna,Completion (pp),Guidance vs Cutoff,1.0101010101010104,-7.070707070707073,8.080808080808083,Centered bootstrap,0.8970551472426379,1
+BigCodeBench / Sol minus Luna,Spend/task (%),Guidance vs Baseline,-1.5751300986564305,-7.542174430706022,4.779092023613305,Centered bootstrap,0.6201189940502975,1
+BigCodeBench / Sol minus Luna,Spend/task (%),Cutoff vs Baseline,3.6530608369696167,-3.4902902389411974,11.142430813118933,Centered bootstrap,0.3159342032898355,1
+BigCodeBench / Sol minus Luna,Spend/task (%),Guidance vs Cutoff,-5.043932994751781,-11.788347144881062,2.3218462327850813,Centered bootstrap,0.16844157792110395,1
+BigCodeBench / Sol minus Luna,Spend/solve (%),Guidance vs Baseline,-1.7312774332435135,-14.022966096505673,12.278390223091694,Centered bootstrap,0.7960101994900255,1
+BigCodeBench / Sol minus Luna,Spend/solve (%),Cutoff vs Baseline,5.119572733361405,-9.368683261972532,23.403481331649832,Centered bootstrap,0.5240737963101845,1
+BigCodeBench / Sol minus Luna,Spend/solve (%),Guidance vs Cutoff,-6.517197500395366,-19.31578448970114,8.658509946187708,Centered bootstrap,0.3722813859307035,1
+BIRD / Luna,Completion (pp),Guidance vs Baseline,-4.0,-12.0,4.0,Exact McNemar,0.454498291015625,1
+BIRD / Luna,Completion (pp),Cutoff vs Baseline,-34.0,-44.0,-24.0,Exact McNemar,1.076841726899147e-09,7.753260433673859e-08
+BIRD / Luna,Completion (pp),Guidance vs Cutoff,30.0,21.0,39.0,Exact McNemar,1.5366822481155396e-08,1.0603107511997223e-06
+BIRD / Luna,Spend/task (%),Guidance vs Baseline,-7.84460610021526,-15.020198804794651,1.8696224945459372,Paired t,0.08295437927877891,1
+BIRD / Luna,Spend/task (%),Cutoff vs Baseline,-16.5512742349657,-23.786960332392084,-7.769846197443766,Paired t,0.000469713685252597,0.027243393744650624
+BIRD / Luna,Spend/task (%),Guidance vs Cutoff,10.433554323244806,-1.940976585074329,23.490607150176796,Paired t,0.10003041317670514,1
+BIRD / Luna,Spend/solve (%),Guidance vs Baseline,-3.2368364052260077,-13.45277728803337,9.687993626676443,Centered bootstrap,0.5803709814509275,1
+BIRD / Luna,Spend/solve (%),Cutoff vs Baseline,40.193859285257666,17.09945848924369,73.90373328914427,Centered bootstrap,0.001399930003499825,0.07559622018899055
+BIRD / Luna,Spend/solve (%),Guidance vs Cutoff,-30.979028547972003,-44.86349190528481,-16.19773347620903,Centered bootstrap,0.0009499525023748813,0.05319734013299335
+BIRD / Sol,Completion (pp),Guidance vs Baseline,1.0,-5.0,7.0,Exact McNemar,1.0,1
+BIRD / Sol,Completion (pp),Cutoff vs Baseline,-23.0,-33.0,-13.0,Exact McNemar,3.39532271027565e-05,0.002173006534576416
+BIRD / Sol,Completion (pp),Guidance vs Cutoff,24.0,14.0,34.0,Exact McNemar,8.430331945419312e-06,0.0005648322403430939
+BIRD / Sol,Spend/task (%),Guidance vs Baseline,-6.198560742557908,-9.72769801851209,-2.671173896692928,Paired t,0.001003618839970889,0.055199036198398894
+BIRD / Sol,Spend/task (%),Cutoff vs Baseline,-18.065907798863567,-22.641237709661258,-13.696625242917527,Paired t,1.3143441117399005e-08,9.200408782179304e-07
+BIRD / Sol,Spend/task (%),Guidance vs Cutoff,14.484016039590731,8.118849836139523,22.50964744025466,Paired t,0.0002593850095810879,0.015303715565284185
+BIRD / Sol,Spend/solve (%),Guidance vs Baseline,-7.289275152528149,-15.14362351615676,1.2348787118943998,Centered bootstrap,0.09089545522723864,1
+BIRD / Sol,Spend/solve (%),Cutoff vs Baseline,12.328997372525768,-2.080590873788996,31.282712852955,Centered bootstrap,0.11729413529323533,1
+BIRD / Sol,Spend/solve (%),Guidance vs Cutoff,-17.46501169238807,-29.846094739095065,-4.724679779167761,Centered bootstrap,0.015699215039248038,0.8006599670016499
+BIRD / Sol minus Luna,Completion (pp),Guidance vs Baseline,5.0,-5.0,15.0,Centered bootstrap,0.38553072346382683,1
+BIRD / Sol minus Luna,Completion (pp),Cutoff vs Baseline,11.0,-2.0,24.0,Centered bootstrap,0.11164441777911105,1
+BIRD / Sol minus Luna,Completion (pp),Guidance vs Cutoff,-6.0,-18.0,6.0,Centered bootstrap,0.351932403379831,1
+BIRD / Sol minus Luna,Spend/task (%),Guidance vs Baseline,1.786162793083343,-7.909367205569875,10.825975657754952,Centered bootstrap,0.7073646317684116,1
+BIRD / Sol minus Luna,Spend/task (%),Cutoff vs Baseline,-1.8150469644828446,-10.374146968773633,6.6537843982300675,Centered bootstrap,0.6806159692015399,1
+BIRD / Sol minus Luna,Spend/task (%),Guidance vs Cutoff,3.6677817183081975,-7.269848660791438,16.47097487752539,Centered bootstrap,0.5308234588270586,1
+BIRD / Sol minus Luna,Spend/solve (%),Guidance vs Baseline,-4.18799737085178,-18.677037048117548,10.889606532381936,Centered bootstrap,0.5824208789560522,1
+BIRD / Sol minus Luna,Spend/solve (%),Cutoff vs Baseline,-19.875950383842582,-37.15828523685769,1.0509983850475346,Centered bootstrap,0.06854657267136643,1
+BIRD / Sol minus Luna,Spend/solve (%),Guidance vs Cutoff,19.579580772746226,-5.000760718582217,52.048437277068984,Centered bootstrap,0.1335933203339833,1
+Luna / BIRD minus BigCodeBench,Completion (pp),Guidance vs Baseline,-0.9696969696969759,-9.0,7.080808080808083,Centered bootstrap,0.9086545672716364,1
+Luna / BIRD minus BigCodeBench,Completion (pp),Cutoff vs Baseline,-27.939393939393945,-39.0,-16.848484848484844,Centered bootstrap,4.999750012499375e-05,0.003149842507874606
+Luna / BIRD minus BigCodeBench,Completion (pp),Guidance vs Cutoff,26.96969696969697,15.898989898989903,38.03030303030303,Centered bootstrap,4.999750012499375e-05,0.003149842507874606
+Luna / BIRD minus BigCodeBench,Spend/task (%),Guidance vs Baseline,-4.500561939103594,-13.942651981242063,7.351849689288506,Centered bootstrap,0.4145792710364482,1
+Luna / BIRD minus BigCodeBench,Spend/task (%),Cutoff vs Baseline,5.152999334353757,-6.034511219910291,18.13461791532257,Centered bootstrap,0.3896305184740763,1
+Luna / BIRD minus BigCodeBench,Spend/task (%),Guidance vs Cutoff,-9.180490651305186,-20.79798622796823,3.8331427143191146,Centered bootstrap,0.16184190790460476,1
+Luna / BIRD minus BigCodeBench,Spend/solve (%),Guidance vs Baseline,-4.577577614959212,-17.15785216018667,10.803616130601586,Centered bootstrap,0.5272736363181841,1
+Luna / BIRD minus BigCodeBench,Spend/solve (%),Cutoff vs Baseline,59.5611964092903,27.674092833739707,103.44948762382893,Centered bootstrap,0.00024998750062496874,0.014999250037498125
+Luna / BIRD minus BigCodeBench,Spend/solve (%),Guidance vs Cutoff,-40.19697487083714,-53.89148478310175,-23.71512224114199,Centered bootstrap,9.99950002499875e-05,0.006099695015249237
+Sol / BIRD minus BigCodeBench,Completion (pp),Guidance vs Baseline,4.030303030303031,-4.030303030303031,12.121212121212125,Centered bootstrap,0.33723313834308283,1
+Sol / BIRD minus BigCodeBench,Completion (pp),Cutoff vs Baseline,-15.929292929292927,-27.03030303030303,-4.848484848484844,Centered bootstrap,0.0087995600219989,0.45757712114394283
+Sol / BIRD minus BigCodeBench,Completion (pp),Guidance vs Cutoff,19.95959595959596,8.949494949494948,30.969696969696976,Centered bootstrap,0.000599970001499925,0.03419829008549572
+Sol / BIRD minus BigCodeBench,Spend/task (%),Guidance vs Baseline,-1.2391750290574781,-7.052843017559438,4.822198922869453,Centered bootstrap,0.6916154192290386,1
+Sol / BIRD minus BigCodeBench,Spend/task (%),Cutoff vs Baseline,-0.3942361390942799,-7.725966972519424,7.369905690181964,Centered bootstrap,0.9177541122943853,1
+Sol / BIRD minus BigCodeBench,Spend/task (%),Guidance vs Cutoff,-0.8482831286180501,-8.682774598415985,8.322519284567607,Centered bootstrap,0.8429578521073946,1
+Sol / BIRD minus BigCodeBench,Spend/solve (%),Guidance vs Baseline,-6.963139993761433,-18.97129646619696,5.994043520115539,Centered bootstrap,0.2895855207239638,1
+Sol / BIRD minus BigCodeBench,Spend/solve (%),Cutoff vs Baseline,21.620445036816495,1.6845174766349231,46.19681080667341,Centered bootstrap,0.034698265086745665,1
+Sol / BIRD minus BigCodeBench,Spend/solve (%),Guidance vs Cutoff,-23.502286167367014,-36.21911285704905,-9.064391213609348,Centered bootstrap,0.0034498275086245686,0.18284085795710214

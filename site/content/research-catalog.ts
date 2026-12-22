@@ -3,6 +3,7 @@ export type ResearchTrack = "cost" | "trust" | "agents";
 export type ResearchStudy = {
   id: string;
   track: ResearchTrack;
+  secondaryTrack?: ResearchTrack;
   title: string;
   path: string;
   date: string;
@@ -39,6 +40,18 @@ export const researchTracks: {
 ];
 
 export const publishedStudies: ResearchStudy[] = [
+  {
+    id: "agent-budgets",
+    track: "cost",
+    secondaryTrack: "agents",
+    title: "Does giving an AI agent a budget make it more efficient?",
+    path: "/research/does-giving-an-ai-agent-a-budget-make-it-more-efficient",
+    date: "Dec 18, 2026",
+    iso: "2026-12-18",
+    method: "Agent behavior · Budget experiment",
+    summary: "A hard budget cut spending by 17% to 21%. On database questions, it also left Luna with 34 fewer correct answers and Sol with 23 fewer.",
+    image: "/research-assets/agent-budgets/budget-hero.png",
+  },
 {
   "id": "escalation",
   "track": "trust",

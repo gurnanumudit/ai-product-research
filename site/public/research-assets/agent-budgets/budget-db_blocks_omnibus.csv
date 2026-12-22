@@ -1,0 +1,25 @@
+sample,metric,test,raw_p,holm_p
+BigCodeBench / Luna,Completion (pp),Cochran Q,0.10539922456186433,0.8431937964949147
+BigCodeBench / Luna,Spend/task (%),Centered bootstrap,4.999750012499375e-05,0.00119994000299985
+BigCodeBench / Luna,Spend/solve (%),Centered bootstrap,0.09209539523023849,0.8288585570721464
+BigCodeBench / Sol,Completion (pp),Cochran Q,0.04580631417262147,0.5038694558988362
+BigCodeBench / Sol,Spend/task (%),Centered bootstrap,4.999750012499375e-05,0.00119994000299985
+BigCodeBench / Sol,Spend/solve (%),Centered bootstrap,0.17944102794860256,1
+BigCodeBench / Sol minus Luna,Completion (pp),Centered bootstrap,0.9880505974701265,1
+BigCodeBench / Sol minus Luna,Spend/task (%),Centered bootstrap,0.37943102844857757,1
+BigCodeBench / Sol minus Luna,Spend/solve (%),Centered bootstrap,0.6622668866556672,1
+BIRD / Luna,Completion (pp),Centered bootstrap,4.999750012499375e-05,0.00119994000299985
+BIRD / Luna,Spend/task (%),Centered bootstrap,0.008249587520623968,0.12374381280935953
+BIRD / Luna,Spend/solve (%),Centered bootstrap,0.00044997750112494374,0.008099595020248988
+BIRD / Sol,Completion (pp),Centered bootstrap,0.000599970001499925,0.010199490025498725
+BIRD / Sol,Spend/task (%),Centered bootstrap,9.99950002499875e-05,0.00199990000499975
+BIRD / Sol,Spend/solve (%),Centered bootstrap,0.012549372531373431,0.1631418429078546
+BIRD / Sol minus Luna,Completion (pp),Centered bootstrap,0.03984800759962002,0.47817609119544024
+BIRD / Sol minus Luna,Spend/task (%),Centered bootstrap,0.768811559422029,1
+BIRD / Sol minus Luna,Spend/solve (%),Centered bootstrap,0.047297635118244086,0.5038694558988362
+Luna / BIRD minus BigCodeBench,Completion (pp),Centered bootstrap,4.999750012499375e-05,0.00119994000299985
+Luna / BIRD minus BigCodeBench,Spend/task (%),Centered bootstrap,0.2508374581270936,1
+Luna / BIRD minus BigCodeBench,Spend/solve (%),Centered bootstrap,9.99950002499875e-05,0.00199990000499975
+Sol / BIRD minus BigCodeBench,Completion (pp),Centered bootstrap,0.00839958002099895,0.12374381280935953
+Sol / BIRD minus BigCodeBench,Spend/task (%),Centered bootstrap,0.9324033798310084,1
+Sol / BIRD minus BigCodeBench,Spend/solve (%),Centered bootstrap,0.0042997850107494625,0.0687965601719914

@@ -16,9 +16,9 @@ const financialPartThree = "/research/when-is-ai-escalation-worth-the-cost";
 export function ResearchCatalog() {
   const [selected, setSelected] = useState<ResearchTrack | "all">("all");
   const results = useRef<HTMLElement>(null);
-  const count = (track: ResearchTrack) => publishedStudies.filter((study) => study.track === track).length;
+  const count = (track: ResearchTrack) => publishedStudies.filter((study) => study.track === track || study.secondaryTrack === track).length;
   const visible = publishedStudies
-    .filter((study) => selected === "all" || study.track === selected)
+    .filter((study) => selected === "all" || study.track === selected || study.secondaryTrack === selected)
     .sort((a, b) => b.iso.localeCompare(a.iso));
 
   function choose(track: ResearchTrack | "all") {

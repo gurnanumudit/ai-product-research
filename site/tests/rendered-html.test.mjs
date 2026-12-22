@@ -49,7 +49,7 @@ test('production homepage and article render with direct study links', async () 
     assert.ok(!homeHtml.includes('—'), 'homepage copy avoids em dashes');
     assert.ok(!homeHtml.includes('<h1 id="research-title">Research</h1>'));
     assert.ok(homeHtml.includes('I measure cost, success and decision quality'));
-    for (const text of ['Three questions guide the work', 'Cost and quality', 'Trust and review', 'Agent behavior', 'All 11 published studies', 'Flagship research', 'How AI negotiates', 'Featured exploration', 'How AI negotiates Part 2', 'Nov 4, 2026', 'My background is in finance and data science', 'what an AI system delivers per dollar']) assert.ok(homeHtml.includes(text), `Missing homepage content: ${text}`);
+    for (const text of ['Three questions guide the work', 'Cost and quality', 'Trust and review', 'Agent behavior', 'All 12 published studies', 'Flagship research', 'How AI negotiates', 'Featured exploration', 'How AI negotiates Part 2', 'Nov 4, 2026', 'My background is in finance and data science', 'what an AI system delivers per dollar']) assert.ok(homeHtml.includes(text), `Missing homepage content: ${text}`);
     for (const text of ['Checking calculations and cited figures helped select more wrong answers', 'That advantage did not hold across models.', 'Can we catch AI mistakes, improve the answers and make the extra work pay off?', 'Three-part series', 'Source checks and escalation improved answers', 'Read Part 3']) assert.ok(homeHtml.includes(text), `Missing flagship summary: ${text}`);
     assert.ok(homeHtml.includes('application/ld+json'), 'homepage includes structured data');
     assert.equal((await fetch(`http://localhost:${port}/robots.txt`)).status, 200);
@@ -61,10 +61,26 @@ test('production homepage and article render with direct study links', async () 
     assert.match(feed.headers.get('content-type'), /application\/rss\+xml/);
     assert.ok((await feed.text()).includes('How AI negotiates Part 2'));
     for (const removed of ['Show article covers', 'Coming next', 'Prompt vs harness', 'Forthcoming conclusion']) assert.ok(!homeHtml.includes(removed), `Unwanted homepage content: ${removed}`);
+    const budgetPath = '/research/does-giving-an-ai-agent-a-budget-make-it-more-efficient';
+    assert.ok(homeHtml.includes(budgetPath));
+    const budgetResponse = await fetch(`http://localhost:${port}${budgetPath}`);
+    assert.equal(budgetResponse.status, 200);
+    const budgetHtml = await budgetResponse.text();
+    checkAnchors(budgetHtml);
+    for (const item of ['December 18, 2026', 'Show statistical significance', 'dc6d98c263fbfd7ad7bd07584f3699d0d9f55e42', 'id="chart-tests"', 'id="reading"', '0.3858509']) assert.ok(budgetHtml.includes(item), item);
+    assert.ok(!budgetHtml.includes('Review draft'));
+    assert.ok(budgetHtml.includes(reviewBuild ? 'noindex, nofollow' : 'index, follow'));
+    await checkSocialPreview(port, budgetPath, '/research-assets/agent-budgets/budget-hero.png');
+    for (const asset of ['agent-budgets.zip', 'budget-study.csv', 'budget-omnibus.csv', 'budget-contrasts.csv', 'budget-db_blocks_omnibus.csv', 'budget-db_blocks_contrasts.csv']) {
+      const response = await fetch(`http://localhost:${port}/research-assets/agent-budgets/${asset}`);
+      assert.equal(response.status, 200, asset);
+      assert.ok((await response.arrayBuffer()).byteLength > 1000);
+    }
     const escalationPath='/research/when-is-ai-escalation-worth-the-cost';
     assert.ok(homeHtml.includes(escalationPath));
     const escalationResponse=await fetch(`http://localhost:${port}${escalationPath}`);assert.equal(escalationResponse.status,200);
     const escalationHtml=await escalationResponse.text();checkAnchors(escalationHtml);
+    assert.ok(escalationHtml.includes(budgetPath));
     for(const text of ['December 4, 2026','Part 3','appendix-research','cost-split-hitab','02937a2523753630a5e569eb4f6fe6852bd3f331','1.84¢','7.50¢'])assert.ok(escalationHtml.includes(text),`Missing escalation content: ${text}`);
     for(const text of ['Review draft','not yet pushed','prepared locally','mudit-escalation-cost-review'])assert.ok(!escalationHtml.includes(text),`Stale escalation copy: ${text}`);
     assert.ok(escalationHtml.includes(reviewBuild?'noindex, nofollow':'index, follow'));
@@ -199,6 +215,7 @@ test('production homepage and article render with direct study links', async () 
       assert.equal(draft.status, 200, 'both canonical and legacy article addresses remain available');
       {
         const draftHtml = await draft.text();
+        assert.ok(draftHtml.includes(budgetPath));
         assert.ok(draftHtml.includes(reviewBuild ? 'noindex, nofollow' : 'index, follow'));
         assert.ok(!draftHtml.includes('Review draft') && !draftHtml.includes('Unpublished'));
         assert.ok(draftHtml.includes('https://research.muditgurnani.com/research/when-is-more-reasoning-worth-it'));
